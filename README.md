@@ -16,9 +16,9 @@
 
 <div align="center">
 
-<a href="trailer.mp4"><img src="imagenes/trailer.webp" alt="Tráiler de La Grisalla" width="800"></a>
+<a href="https://github.com/EdyRGZ/la-grisalla/raw/main/trailer.mp4"><img src="imagenes/trailer.webp" alt="Tráiler de La Grisalla" width="800"></a>
 
-[Ver el tráiler con sonido](trailer.mp4)
+[Descargar el tráiler con sonido (6 MB)](https://github.com/EdyRGZ/la-grisalla/raw/main/trailer.mp4)
 
 </div>
 
