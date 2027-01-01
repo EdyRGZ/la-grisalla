@@ -8,6 +8,8 @@
 
 <sub>El launcher pesa 3 MB, descarga el juego y lo mantiene al día. Gratis, en desarrollo.</sub>
 
+**[Apoyar el juego en Patreon](https://www.patreon.com/LaGrisalla)**
+
 [Historia](#la-historia) · [Imágenes](#imágenes) · [Los nueve doctores](#los-nueve-doctores) · [Cómo jugar](#cómo-jugar) · [Requisitos](#requisitos) · [Créditos](#créditos)
 
 </div>
@@ -90,6 +92,10 @@ Cada doctor de la Orden carga con una gota, y cada gota con un pecado.
 | 3 a 7, y los cinco finales | En camino |
 
 Lo nuevo de cada versión está en [Versiones](https://github.com/EdyRGZ/la-grisalla/releases).
+
+## Apoya el juego
+
+La Grisalla se descarga gratis. Si te gusta y quieres que se termine antes, puedes apoyarla en **[Patreon](https://www.patreon.com/LaGrisalla)**. También ayuda contar qué te ha dado miedo y qué ha fallado.
 
 ## Cómo jugar
 
